@@ -1,55 +1,56 @@
 # Hey 👋
 
-Moi, c'est Jérémy 🚀
+Moi, c'est Jérémy, développeur back-end PHP senior à Lyon.
 
-Mon aventure dans le code a démarré un peu par hasard. Imaginez, moi, sans aucune idée de ce que c'était le HTML ou le CSS, me lançant tête baissée dans Dreamweaver MX 2004. Oui, ça date !
+Tout a commencé un peu par hasard, sur Dreamweaver MX 2004, sans savoir ce qu'étaient le HTML ou le CSS. Oui, ça date. Depuis, je n'ai pas lâché mon clavier.
 
-Depuis, je n'ai pas lâché mon clavier. En dehors de mes heures à jongler avec les bugs du boulot, je m'éclate sur des tas de projets, souvent open-source ([Symfony](https://github.com/symfony/symfony/pulls?q=is%3Apr+sort%3Aupdated-desc+author%3Ababeuloula+is%3Amerged), ça vous dit quelque chose ?). J'adore l'idée de partager, d'échanger et de construire ensemble. D'ailleurs, tous mes projets sont en mode [Beerware](https://fr.wikipedia.org/wiki/Beerware). Traduction : si on se croise et que mon boulot te plaît, tu sais ce qu'il te reste à faire... 🍻
+Aujourd'hui, je suis développeur senior chez [Wecandoo](https://wecandoo.fr), la plateforme pour réserver des ateliers chez des artisans, après plusieurs années comme lead dev. Je m'occupe aussi de la technique et des photos de concerts sur la région lyonnaise pour [Metal Sound Media](https://metalsoundmedia.com), un webzine metal. Le reste du temps, je bricole des apps Android et macOS, de la domotique et des outils PHP.
 
-Si t'as envie de programmer avec moi ou juste de discuter tech autour d'une bière virtuelle (ou non), je suis ton homme ! Ensemble, on peut sûrement créer des trucs qui déchirent.
+## Ce sur quoi je bosse
 
-## Mes sites
+### Web
 
-- [Hardly Smart: work smarter, not harder](https://www.hardly-smart.fr) (blog collaboratif)
-- [Mes photos](https://www.jeremy-reynaud.fr)
-- [Metal Sound Media](https://metalsoundmedia.com) (webzine sur la musique metal)
-- [Mon blog](https://www.babeuloula.fr) (ancien)
+- ⚡ [**cdn-php**](https://github.com/babeuloula/cdn-php) : un CDN léger en PHP qui récupère, optimise et met en cache les images, avec son [bundle Symfony](https://github.com/babeuloula/cdn-php-bundle).
+- 🤘 [**Metal Sound Media**](https://metalsoundmedia.com) : je maintiens le site du webzine, et [visual-editor](https://github.com/metal-sound-media/visual-editor), un éditeur de pages en Web Component, en JavaScript vanilla.
 
-## Mes réseaux
+### Mobile
 
-- [📷 Instagram (shooting)](https://www.instagram.com/jeremy.photos.shoot/)
-- [🤘 Instagram (live)](https://www.instagram.com/jeremy.photos.live/)
+- 📱 [**TapShot**](https://github.com/babeuloula/TapShot) : une app Android qui fait une capture d'écran quand on tape 2 ou 3 fois au dos du téléphone. Sans réseau, avec le minimum de permissions.
+- 🖼️ [**photoswipe**](https://github.com/babeuloula/photoswipe) : une app Android pour trier ses photos à la façon Tinder.
 
-<!--
-### Mes principaux repos
+### Desktop
 
-<a href="https://github.com/babeuloula/github-pr-review" title="Github PR Review">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=babeuloula&repo=github-pr-review&theme=gotham" />
-</a>
-<a href="https://github.com/babeuloula/phpcs" title="PHPCS">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=babeuloula&repo=phpcs&theme=gotham" />
-</a>
--->
+- ☕ [**KeepAwake**](https://github.com/babeuloula/keep-awake) : un interrupteur du Centre de contrôle macOS qui empêche la veille et l'extinction de l'écran (en cours de développement).
 
-Si vous aussi vous souhaitez collaborez à mes projets, ils sont tous open-source et sous licence [Beerware](https://fr.wikipedia.org/wiki/Beerware).
+### Domotique et automatisation
 
-## Ce que j'écoute actuellement
+- 💬 **Notifications Signal** : une [intégration Home Assistant](https://github.com/babeuloula/ha_signal_notifier) et un [node n8n](https://github.com/babeuloula/n8n-nodes-signal-api) pour envoyer des messages via `signal-cli-rest-api`.
+
+### Outils
+
+- 🛠️ [**dotfiles**](https://github.com/babeuloula/dotfiles) : ma config pour macOS, Linux desktop et serveurs, installée en une commande.
+
+## J'ai contribué à
+
+[Symfony](https://github.com/symfony/symfony/pulls?q=is%3Apr+author%3Ababeuloula+is%3Amerged) · [PHP Depend](https://github.com/pdepend/pdepend/pulls?q=is%3Apr+author%3Ababeuloula+is%3Amerged) · [Laravel Livewire Wizard](https://github.com/spatie/laravel-livewire-wizard/pulls?q=is%3Apr+author%3Ababeuloula+is%3Amerged)
+
+Mes projets sont open source, la plupart sous licence MIT ou Apache 2.0. Dans l'esprit, ils sont surtout sous licence [Beerware](https://fr.wikipedia.org/wiki/Beerware) : si on se croise et que mon travail t'a servi, tu sais ce qu'il te reste à faire 🍻
+
+## Derrière l'objectif
+
+Quand je ne code pas, je fais de la photo : des shootings et beaucoup de concerts.
+
+- [Mon site photo](https://www.jeremy-reynaud.fr)
+- [Instagram (shooting)](https://www.instagram.com/jeremy.photos.shoot/)
+- [Instagram (live)](https://www.instagram.com/jeremy.photos.live/)
+
+## Me trouver
+
+Surtout pour de la veille, je n'y poste pas beaucoup :
+
+- [Bluesky](https://bsky.app/profile/babeuloula.fr)
+- [X / Twitter](https://x.com/_babeuloula_)
+
+## Ce que j'écoute en ce moment
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=babeuloula&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false)](https://github.com/kittinan/spotify-github-profile)
-
-<!--
-Cards générées avec : https://github.com/anuraghazra/github-readme-stats
-
-**babeuloula/babeuloula** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
