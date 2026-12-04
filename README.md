@@ -12,6 +12,7 @@ Aujourd'hui, je suis développeur senior chez [Wecandoo](https://wecandoo.fr), l
 
 - ⚡ [**cdn-php**](https://github.com/babeuloula/cdn-php) : un CDN léger en PHP qui récupère, optimise et met en cache les images, avec son [bundle Symfony](https://github.com/babeuloula/cdn-php-bundle).
 - 🤘 [**Metal Sound Media**](https://metalsoundmedia.com) : je maintiens le site du webzine, et [visual-editor](https://github.com/metal-sound-media/visual-editor), un éditeur de pages en Web Component, en JavaScript vanilla.
+- 🎧 [**your_spotify**](https://github.com/babeuloula/your_spotify) : mon fork maintenu de ce tableau de bord auto-hébergé de statistiques Spotify. J'y ai intégré des PR en attente, corrigé les boucles de connexion et la synchro qui se bloquait, ajouté la traduction française et un endpoint `/health`.
 
 ### Mobile
 
@@ -53,4 +54,4 @@ Surtout pour de la veille, je n'y poste pas beaucoup :
 
 ## Ce que j'écoute en ce moment
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=babeuloula&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false)](https://github.com/kittinan/spotify-github-profile)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=babeuloula&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=true&profanity=true&hide_remaster=true&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=babeuloula&redirect=true)
