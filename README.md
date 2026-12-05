@@ -21,7 +21,7 @@ Aujourd'hui, je suis développeur senior chez [Wecandoo](https://wecandoo.fr), l
 
 ### Desktop
 
-- ☕ [**KeepAwake**](https://github.com/babeuloula/keep-awake) : un interrupteur du Centre de contrôle macOS qui empêche la veille et l'extinction de l'écran (en cours de développement).
+- ☕ [**KeepAwake**](https://github.com/babeuloula/keep-awake) : un interrupteur du Centre de contrôle macOS qui empêche la veille et l'extinction de l'écran.
 
 ### Domotique et automatisation
 
